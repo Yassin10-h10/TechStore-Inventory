@@ -1,0 +1,61 @@
+{
+  "produits": [
+    {
+      "id": "1",
+      "nom": "PC Portable",
+      "categorie": "Informatique",
+      "prix": 6500,
+      "quantite": 10
+    },
+    {
+      "id": "2",
+      "nom": "Souris",
+      "categorie": "Accessoires",
+      "prix": 150,
+      "quantite": 30
+    },
+    {
+      "id": "3",
+      "nom": "Clavier",
+      "categorie": "Accessoires",
+      "prix": 250,
+      "quantite": 20
+    },
+    {
+      "id": "4",
+      "nom": "Samsung Galaxy",
+      "categorie": "Téléphonie",
+      "prix": 3500,
+      "quantite": 8
+    },
+    {
+      "id": "5",
+      "nom": "Écran HP",
+      "categorie": "Informatique",
+      "prix": 1800,
+      "quantite": 12
+    },
+    {
+      "nom": "capble",
+      "categorie": "Téléphonie",
+      "prix": 50,
+      "quantite": 2,
+      "id": "L7yDy3mmIWY"
+    },
+    {
+      "nom": "ahmed",
+      "categorie": "Accessoires",
+      "prix": 2555,
+      "quantite": 88,
+      "id": "69a-eLbbqCQ"
+    },
+    {
+      "nom": "test",
+      "categorie": "Informatique",
+      "prix": 1,
+      "quantite": 1,
+      "id": "9i7HCOq4suw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
